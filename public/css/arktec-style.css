@@ -10167,8 +10167,12 @@ section#ptx-error h2 {
     max-width: 100%;
   }
   .ar-main-slider-item-2 {
-    padding: 110px 15px 135px;
-  }
+    width: 100%;
+    min-height: calc(100svh - 110px);
+    height: auto;
+    padding: 60px 15px 85px;
+    box-sizing: border-box;
+}
   .ar-counter-item-2:before {
     display: none;
   }
