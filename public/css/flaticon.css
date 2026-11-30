@@ -1,0 +1,45 @@
+/* Flaticon icon font: Flaticon */
+@font-face {
+  font-family: "Flaticon";
+  src: url("/fonts/Flaticon.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {   
+  font-family: Flaticon;
+  font-style: normal;
+  line-height: 1;
+}
+
+.flaticon-line:before { content: "\f100"; }
+.flaticon-calendar:before { content: "\f101"; }
+.flaticon-search:before { content: "\f102"; }
+.flaticon-share:before { content: "\f103"; }
+.flaticon-comment:before { content: "\f104"; }
+.flaticon-arrow:before { content: "\f105"; }
+.flaticon-bell:before { content: "\f106"; }
+.flaticon-right-arrow-angle:before { content: "\f107"; }
+.flaticon-menu:before { content: "\f108"; }
+.flaticon-chat:before { content: "\f109"; }
+.flaticon-location-pin:before { content: "\f10a"; }
+.flaticon-lock:before { content: "\f10b"; }
+.flaticon-lamp:before { content: "\f10c"; }
+.flaticon-telephone:before { content: "\f10d"; }
+.flaticon-heater:before { content: "\f10e"; }
+.flaticon-doorway:before { content: "\f10f"; }
+.flaticon-floor:before { content: "\f110"; }
+.flaticon-open-access:before { content: "\f111"; }
+.flaticon-planning:before { content: "\f112"; }
+.flaticon-home:before { content: "\f113"; }
+.flaticon-arrows:before { content: "\f114"; }
+.flaticon-night:before { content: "\f115"; }
+.flaticon-house:before { content: "\f116"; }
+.flaticon-school:before { content: "\f117"; }
+.flaticon-repair:before { content: "\f118"; }
+.flaticon-down-arrow:before { content: "\f119"; }
+.flaticon-line-1:before { content: "\f11a"; }
+.flaticon-next:before { content: "\f11b"; }
+.flaticon-back:before { content: "\f11c"; }

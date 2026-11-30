@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "flaticon_ard";
+  src: url("/fonts/flaticon_ard.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+i[class^="flaticon-ard-"]:before, i[class*=" flaticon-ard-"]:before {
+  font-family: flaticon_ard !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-ard-long-arrow-pointing-to-the-right:before { content: "\f101"; }
+.flaticon-ard-maps-and-flags:before { content: "\f102"; }
+.flaticon-ard-phone-call:before { content: "\f103"; }
+.flaticon-ard-3d-printing-cube:before { content: "\f104"; }
+.flaticon-ard-sun:before { content: "\f105"; }
+.flaticon-ard-blueprint:before { content: "\f106"; }
+.flaticon-ard-building:before { content: "\f107"; }
+.flaticon-ard-staircase:before { content: "\f108"; }
+.flaticon-ard-window:before { content: "\f109"; }
+.flaticon-ard-twitter:before { content: "\f10a"; }
+.flaticon-ard-right-up:before { content: "\f10b"; }
+.flaticon-ard-arrow:before { content: "\f10c"; }
+.flaticon-ard-upper-right-arrow:before { content: "\f10d"; }
