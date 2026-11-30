@@ -1373,3 +1373,82 @@ h1, h2, h3, h4, h5, h6,
 @media (max-width: 380px) {
   .message-float { left: 10px; right: auto; bottom: 12px; }
 }
+
+/* ================= MOBILE HERO OVERFLOW FIX ================= */
+@media (max-width: 991px) {
+  html, body { overflow-x: hidden; max-width: 100%; }
+
+  /* push hero content below the floating header pill */
+  .ar-main-slider-item-2 {
+    padding: 150px 20px 100px !important;
+    min-height: 0 !important;
+    box-sizing: border-box;
+  }
+  .ar-main-slider-item-2 .ar-main-slider-text {
+    width: 100%;
+    max-width: 100%;
+    gap: 28px 0;
+    box-sizing: border-box;
+  }
+  .ar-main-slider-item-2 .ar-main-slider-testimonial,
+  .ar-main-slider-item-2 .ar-main-slide-text-area {
+    width: 100%;
+    max-width: 100% !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+  }
+  .ar-main-slider-item-2 .ar-main-slider-testimonial .testi-text {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+  }
+  .ar-main-slider-item-2 .ar-main-slider-testimonial .testi-author .inner-img {
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+  }
+  .ar-main-slider-item-2 .ar-main-slider-testimonial .testi-author { gap: 14px; }
+  .ar-main-slider-item-2 .ar-main-slider-testimonial .testi-author .inner-text h3 { font-size: 18px; }
+
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-slug {
+    padding-left: 48px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-slug .subtitle-shape {
+    left: -6px;
+    top: 2px;
+  }
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-slug .subtitle-shape svg {
+    width: 46px;
+    height: auto;
+  }
+  .ar-main-slider-item-2 .ar-main-slide-text-area h1 {
+    font-size: clamp(30px, 9vw, 44px) !important;
+    line-height: 1.15;
+    padding-bottom: 24px;
+    overflow-wrap: anywhere;
+  }
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-btn a { gap: 14px; }
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-btn a .inner-icon {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+  }
+  .ar-main-slider-item-2 .ar-main-slide-text-area .slider-btn a .inner-text { font-size: 15px; }
+
+  /* progress bar + arrows must not bleed out */
+  .ar-slider-main-2 .ar-main-dot-2 { display: none !important; }
+  .ar-slider-arrow {
+    left: 0 !important;
+    right: 0;
+    width: 100%;
+    bottom: 28px !important;
+    top: auto !important;
+    transform: none !important;
+    justify-content: center;
+  }
+}
